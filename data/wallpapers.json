@@ -10,6 +10,116 @@
   },
   "wallpapers": [
     {
+      "slug": "porsche-gt2-rs-wallpaper",
+      "title": "Code Red",
+      "h1": "Red Porsche 911 GT2 RS Wallpaper",
+      "img": "porsche-gt2-rs-wallpaper.jpg",
+      "subject": "Porsche GT2 RS",
+      "mood": "Code red",
+      "credit": "Alexander / Unsplash",
+      "keywords": ["porsche wallpaper", "911 gt2 rs wallpaper", "red porsche wallpaper", "supercar wallpaper iphone", "car wallpaper 4k"],
+      "description": "A red Porsche 911 GT2 RS against a desaturated city building. Free 4K supercar phone wallpaper for iPhone and Android."
+    },
+    {
+      "slug": "toyota-supra-wallpaper",
+      "title": "Legend Reborn",
+      "h1": "Toyota Supra Wallpaper",
+      "img": "toyota-supra-wallpaper.jpg",
+      "subject": "Toyota Supra",
+      "mood": "Legend reborn",
+      "credit": "Bennett / Unsplash",
+      "keywords": ["toyota supra wallpaper", "supra wallpaper", "jdm wallpaper", "black car wallpaper iphone", "car wallpaper 4k"],
+      "description": "A black Toyota GR Supra at a sunset car meet. Free 4K JDM phone wallpaper for iPhone and Android."
+    },
+    {
+      "slug": "lamborghini-aventador-wallpaper",
+      "title": "Raging Bull",
+      "h1": "Red Lamborghini Aventador Wallpaper",
+      "img": "lamborghini-aventador-wallpaper.jpg",
+      "subject": "Aventador SV",
+      "mood": "Raging bull",
+      "credit": "Chris Nguyen / Unsplash",
+      "keywords": ["lamborghini wallpaper", "aventador wallpaper", "red supercar wallpaper", "lamborghini iphone wallpaper", "car wallpaper 4k"],
+      "description": "A red Lamborghini Aventador SV with the sun behind it. Free 4K supercar phone wallpaper for iPhone and Android."
+    },
+    {
+      "slug": "dodge-challenger-wallpaper",
+      "title": "Demon Eyes",
+      "h1": "Dodge Challenger Wallpaper",
+      "img": "dodge-challenger-wallpaper.jpg",
+      "subject": "Dodge Challenger",
+      "mood": "Demon eyes",
+      "credit": "Erik Mclean / Unsplash",
+      "keywords": ["dodge challenger wallpaper", "muscle car wallpaper", "challenger wallpaper iphone", "dark car wallpaper", "car wallpaper 4k"],
+      "description": "A blacked-out Dodge Challenger with glowing red halo headlights at night. Free 4K muscle car phone wallpaper for iPhone and Android."
+    },
+    {
+      "slug": "bmw-m4-wallpaper",
+      "title": "Blue Steel",
+      "h1": "Blue BMW M4 Wallpaper",
+      "img": "bmw-m4-wallpaper.jpg",
+      "subject": "BMW M4",
+      "mood": "Blue steel",
+      "credit": "Martin Katler / Unsplash",
+      "keywords": ["bmw m4 wallpaper", "bmw wallpaper", "blue car wallpaper", "bmw iphone wallpaper", "car wallpaper 4k"],
+      "description": "A blue BMW M4 in a clean white warehouse. Free 4K phone wallpaper for iPhone and Android."
+    },
+    {
+      "slug": "porsche-911-wallpaper",
+      "title": "Golden Hour",
+      "h1": "Black Porsche 911 Wallpaper",
+      "img": "porsche-911-wallpaper.jpg",
+      "subject": "Classic 911",
+      "mood": "Golden hour",
+      "credit": "Adrien Vajas / Unsplash",
+      "keywords": ["porsche 911 wallpaper", "classic porsche wallpaper", "black car wallpaper", "porsche iphone wallpaper", "car wallpaper 4k"],
+      "description": "A classic black Porsche 911 on a forest road in golden evening light. Free 4K phone wallpaper for iPhone and Android."
+    },
+    {
+      "slug": "shelby-gt350-wallpaper",
+      "title": "Sun Down",
+      "h1": "Shelby GT350 Mustang Wallpaper",
+      "img": "shelby-gt350-wallpaper.jpg",
+      "subject": "Shelby GT350",
+      "mood": "Sun down",
+      "credit": "Tyler Clemmensen / Unsplash",
+      "keywords": ["shelby gt350 wallpaper", "mustang wallpaper", "shelby wallpaper iphone", "muscle car wallpaper", "car wallpaper 4k"],
+      "description": "A grey Shelby GT350 Mustang at sunset. Free 4K muscle car phone wallpaper for iPhone and Android."
+    },
+    {
+      "slug": "mercedes-amg-wallpaper",
+      "title": "War Paint",
+      "h1": "Mercedes-AMG C63 Wallpaper",
+      "img": "mercedes-amg-wallpaper.jpg",
+      "subject": "Mercedes-AMG",
+      "mood": "War paint",
+      "credit": "Dhiva Krishna / Unsplash",
+      "keywords": ["mercedes amg wallpaper", "mercedes wallpaper", "amg wallpaper iphone", "matte car wallpaper", "car wallpaper 4k"],
+      "description": "A matte grey Mercedes-AMG C63 with a yellow racing stripe. Free 4K phone wallpaper for iPhone and Android."
+    },
+    {
+      "slug": "audi-r8-wallpaper",
+      "title": "Black Out",
+      "h1": "Black Audi R8 Wallpaper",
+      "img": "audi-r8-wallpaper.jpg",
+      "subject": "Audi R8",
+      "mood": "Black out",
+      "credit": "Ville Kaisla / Unsplash",
+      "keywords": ["audi r8 wallpaper", "audi wallpaper", "black car wallpaper", "audi iphone wallpaper", "car wallpaper 4k"],
+      "description": "A black Audi R8 under parking-garage lights. Free 4K phone wallpaper for iPhone and Android."
+    },
+    {
+      "slug": "mustang-taillight-wallpaper",
+      "title": "After Hours",
+      "h1": "Mustang Taillight Wallpaper",
+      "img": "mustang-taillight-wallpaper.jpg",
+      "subject": "Ford Mustang",
+      "mood": "After hours",
+      "credit": "Joey Banks / Unsplash",
+      "keywords": ["mustang wallpaper", "mustang taillight wallpaper", "muscle car wallpaper", "dark car wallpaper iphone", "car wallpaper 4k"],
+      "description": "A Ford Mustang's glowing tri-bar taillight in a dark garage. Free 4K phone wallpaper for iPhone and Android."
+    },
+    {
       "slug": "ferrari-rain-wallpaper",
       "title": "Rain Session",
       "h1": "Ferrari in the Rain Wallpaper",
