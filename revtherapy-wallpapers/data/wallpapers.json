@@ -1,0 +1,57 @@
+{
+  "site": {
+    "domain": "walls.revtherapy.co",
+    "base_url": "https://walls.revtherapy.co",
+    "brand": "Rev.Therapy",
+    "home": "https://www.revtherapy.co",
+    "umami": "1e17a963-95de-4431-a020-7de53ec30127",
+    "title": "Free 4K Car Wallpapers",
+    "tagline": "Free 4K car wallpapers for iPhone & Android — new drops every week."
+  },
+  "wallpapers": [
+    {
+      "slug": "ferrari-rain-wallpaper",
+      "title": "Rain Session",
+      "h1": "Ferrari in the Rain Wallpaper",
+      "img": "ferrari-rain-wallpaper.jpg",
+      "subject": "Ferrari 488",
+      "mood": "Wet city streets at dusk",
+      "credit": "Lorenzo Gerosa / Unsplash",
+      "keywords": ["ferrari wallpaper", "ferrari 488 wallpaper", "dark car wallpaper", "supercar wallpaper iphone", "car wallpaper 4k"],
+      "description": "A dark Ferrari 488 on wet city streets at dusk, tail lights glowing in the rain. Free 4K phone wallpaper for iPhone and Android."
+    },
+    {
+      "slug": "red-bmw-z4-wallpaper",
+      "title": "Northbound",
+      "h1": "Red BMW Z4 Wallpaper",
+      "img": "red-bmw-z4-wallpaper.jpg",
+      "subject": "BMW Z4",
+      "mood": "Norwegian waterfall road",
+      "credit": "Alain Gehri / Unsplash",
+      "keywords": ["bmw wallpaper", "bmw z4 wallpaper", "red car wallpaper", "roadster wallpaper", "car wallpaper 4k iphone"],
+      "description": "A red BMW Z4 roadster parked against a Norwegian waterfall and misty mountains. Free 4K phone wallpaper for iPhone and Android."
+    },
+    {
+      "slug": "turbo-boost-wallpaper",
+      "title": "Full Boost",
+      "h1": "Turbo Boost Wallpaper",
+      "img": "turbo-boost-wallpaper.jpg",
+      "subject": "Turbo spool",
+      "mood": "Black & red minimal",
+      "credit": null,
+      "keywords": ["turbo wallpaper", "boost gauge wallpaper", "jdm wallpaper", "minimal car wallpaper", "black and red wallpaper"],
+      "description": "A minimal turbo spool gauge in black and red, glowing at full boost. Free 4K phone wallpaper for car lovers, iPhone and Android."
+    },
+    {
+      "slug": "drag-launch-lights-wallpaper",
+      "title": "Launch",
+      "h1": "Drag Launch Lights Wallpaper",
+      "img": "drag-launch-lights-wallpaper.jpg",
+      "subject": "Staging tree",
+      "mood": "0-100 starts here",
+      "credit": null,
+      "keywords": ["drag racing wallpaper", "staging lights wallpaper", "racing wallpaper", "jdm wallpaper", "dark car wallpaper iphone"],
+      "description": "The drag strip staging tree lit red, the moment before launch. Free 4K phone wallpaper for racing fans, iPhone and Android."
+    }
+  ]
+}
