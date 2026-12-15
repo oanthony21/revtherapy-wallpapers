@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://walls.revtherapy.co/sitemap.xml
