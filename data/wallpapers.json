@@ -10,6 +10,50 @@
   },
   "wallpapers": [
     {
+      "slug": "bmw-m3-e30-wallpaper",
+      "title": "M3",
+      "h1": "BMW M3 E30 Wallpaper",
+      "img": "bmw-m3-e30-wallpaper.jpg",
+      "subject": "BMW M3 (E30)",
+      "mood": "Alpine icon at golden hour",
+      "credit": null,
+      "keywords": ["bmw m3 wallpaper", "e30 m3 wallpaper", "bmw wallpaper", "red bmw wallpaper iphone", "car wallpaper 4k"],
+      "description": "The classic red BMW M3 E30 on an alpine mountain road at golden hour, with the M badge. Free 4K phone wallpaper for iPhone and Android."
+    },
+    {
+      "slug": "bmw-m4-neon-wallpaper",
+      "title": "M4 Neon",
+      "h1": "BMW M4 Neon City Wallpaper",
+      "img": "bmw-m4-neon-wallpaper.jpg",
+      "subject": "BMW M4",
+      "mood": "Neon city at night",
+      "credit": null,
+      "keywords": ["bmw m4 wallpaper", "purple bmw wallpaper", "neon car wallpaper", "bmw m4 iphone wallpaper", "car wallpaper 4k"],
+      "description": "A purple BMW M4 on a neon-lit city street at night, with the M badge. Free 4K phone wallpaper for iPhone and Android."
+    },
+    {
+      "slug": "bmw-m5-wallpaper",
+      "title": "M5",
+      "h1": "BMW M5 Wallpaper",
+      "img": "bmw-m5-wallpaper.jpg",
+      "subject": "BMW M5",
+      "mood": "Coast at sunset",
+      "credit": null,
+      "keywords": ["bmw m5 wallpaper", "black bmw wallpaper", "bmw wallpaper", "bmw m5 iphone wallpaper", "car wallpaper 4k"],
+      "description": "A black BMW M5 on a stormy coastline at sunset with gold wheels, M badge. Free 4K phone wallpaper for iPhone and Android."
+    },
+    {
+      "slug": "bmw-m4-street-wallpaper",
+      "title": "M4 Street",
+      "h1": "BMW M4 Street Wallpaper",
+      "img": "bmw-m4-street-wallpaper.jpg",
+      "subject": "BMW M4",
+      "mood": "Rainy Chinatown night",
+      "credit": null,
+      "keywords": ["bmw m4 wallpaper", "purple bmw wallpaper", "bmw wallpaper iphone", "street car wallpaper", "car wallpaper 4k"],
+      "description": "A purple BMW M4 on a rainy Chinatown street at night, with the M badge. Free 4K phone wallpaper for iPhone and Android."
+    },
+    {
       "slug": "porsche-gt2-rs-wallpaper",
       "title": "Code Red",
       "h1": "Red Porsche 911 GT2 RS Wallpaper",
