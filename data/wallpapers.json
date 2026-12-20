@@ -11,7 +11,7 @@
   "wallpapers": [
     {
       "slug": "bugatti-chiron-wallpaper",
-      "title": "Dark Matter",
+      "title": "Bugatti Chiron",
       "h1": "Black Bugatti Chiron Wallpaper",
       "img": "bugatti-chiron-wallpaper.jpg",
       "subject": "Bugatti Chiron",
@@ -28,7 +28,7 @@
     },
     {
       "slug": "bmw-m4-g82-wallpaper",
-      "title": "Green Hell",
+      "title": "BMW M4 (G82)",
       "h1": "Green BMW M4 Wallpaper",
       "img": "bmw-m4-g82-wallpaper.jpg",
       "subject": "BMW M4 (G82)",
@@ -45,7 +45,7 @@
     },
     {
       "slug": "jeep-wrangler-rubicon-wallpaper",
-      "title": "Full Moon",
+      "title": "Jeep Wrangler Rubicon",
       "h1": "Black Jeep Wrangler Rubicon Wallpaper",
       "img": "jeep-wrangler-rubicon-wallpaper.jpg",
       "subject": "Jeep Wrangler Rubicon",
@@ -62,7 +62,7 @@
     },
     {
       "slug": "mercedes-amg-gt-wallpaper",
-      "title": "Back Alley",
+      "title": "Mercedes-AMG GT",
       "h1": "Black Mercedes-AMG GT Wallpaper",
       "img": "mercedes-amg-gt-wallpaper.jpg",
       "subject": "Mercedes-AMG GT",
@@ -79,7 +79,7 @@
     },
     {
       "slug": "vw-golf-gti-wallpaper",
-      "title": "Night Shift",
+      "title": "Volkswagen Golf GTI",
       "h1": "Black VW Golf GTI Wallpaper",
       "img": "vw-golf-gti-wallpaper.jpg",
       "subject": "Volkswagen Golf GTI",
@@ -96,7 +96,7 @@
     },
     {
       "slug": "ram-1500-wallpaper",
-      "title": "Heavy Metal",
+      "title": "RAM 1500",
       "h1": "Black RAM 1500 Wallpaper",
       "img": "ram-1500-wallpaper.jpg",
       "subject": "RAM 1500",
@@ -113,7 +113,7 @@
     },
     {
       "slug": "bmw-m3-g80-wallpaper",
-      "title": "Low Light",
+      "title": "BMW M3 (G80)",
       "h1": "Black BMW M3 Wallpaper",
       "img": "bmw-m3-g80-wallpaper.jpg",
       "subject": "BMW M3 (G80)",
@@ -130,7 +130,7 @@
     },
     {
       "slug": "nissan-370z-wallpaper",
-      "title": "Pit Lane",
+      "title": "Nissan 370Z",
       "h1": "Grey Nissan 370Z Wallpaper",
       "img": "nissan-370z-wallpaper.jpg",
       "subject": "Nissan 370Z",
@@ -147,7 +147,7 @@
     },
     {
       "slug": "mercedes-amg-glc-63-wallpaper",
-      "title": "Red District",
+      "title": "Mercedes-AMG GLC 63",
       "h1": "Mercedes-AMG GLC 63 Wallpaper",
       "img": "mercedes-amg-glc-63-wallpaper.jpg",
       "subject": "Mercedes-AMG GLC 63",
@@ -164,7 +164,7 @@
     },
     {
       "slug": "mercedes-amg-cls-63-wallpaper",
-      "title": "Steel City",
+      "title": "Mercedes-AMG CLS 63",
       "h1": "Black Mercedes-AMG CLS 63 Wallpaper",
       "img": "mercedes-amg-cls-63-wallpaper.jpg",
       "subject": "Mercedes-AMG CLS 63",
@@ -181,7 +181,7 @@
     },
     {
       "slug": "mazda-cx-5-wallpaper",
-      "title": "Race Day",
+      "title": "Mazda CX-5",
       "h1": "Mazda CX-5 Race Car Wallpaper",
       "img": "mazda-cx-5-wallpaper.jpg",
       "subject": "Mazda CX-5 (race build)",
@@ -198,7 +198,7 @@
     },
     {
       "slug": "gmc-sierra-wallpaper",
-      "title": "Mountain Pass",
+      "title": "GMC Sierra AT4X",
       "h1": "Black GMC Sierra AT4X Wallpaper",
       "img": "gmc-sierra-wallpaper.jpg",
       "subject": "GMC Sierra AT4X",
@@ -215,7 +215,7 @@
     },
     {
       "slug": "honda-cr-v-wallpaper",
-      "title": "Blue Hour",
+      "title": "Honda CR-V",
       "h1": "Grey Honda CR-V Wallpaper",
       "img": "honda-cr-v-wallpaper.jpg",
       "subject": "Honda CR-V",
@@ -232,7 +232,7 @@
     },
     {
       "slug": "audi-rs3-wallpaper",
-      "title": "Last Light",
+      "title": "Audi RS 3 Sportback",
       "h1": "Red Audi RS 3 Wallpaper",
       "img": "audi-rs3-wallpaper.jpg",
       "subject": "Audi RS 3 Sportback",
@@ -249,7 +249,7 @@
     },
     {
       "slug": "audi-rs5-avant-wallpaper",
-      "title": "High Ground",
+      "title": "Audi RS 5 Avant",
       "h1": "Red Audi RS 5 Avant Wallpaper",
       "img": "audi-rs5-avant-wallpaper.jpg",
       "subject": "Audi RS 5 Avant",
@@ -266,7 +266,7 @@
     },
     {
       "slug": "audi-rs6-avant-wallpaper",
-      "title": "Center Stage",
+      "title": "Audi RS 6 Avant",
       "h1": "Black Audi RS 6 Avant Wallpaper",
       "img": "audi-rs6-avant-wallpaper.jpg",
       "subject": "Audi RS 6 Avant",
@@ -283,7 +283,7 @@
     },
     {
       "slug": "audi-rs7-wallpaper",
-      "title": "Storm Front",
+      "title": "Audi RS 7 Sportback",
       "h1": "Black Audi RS 7 Wallpaper",
       "img": "audi-rs7-wallpaper.jpg",
       "subject": "Audi RS 7 Sportback",
@@ -300,7 +300,7 @@
     },
     {
       "slug": "audi-rsq3-wallpaper",
-      "title": "Acid Rain",
+      "title": "Audi RS Q3 Sportback",
       "h1": "Green Audi RS Q3 Wallpaper",
       "img": "audi-rsq3-wallpaper.jpg",
       "subject": "Audi RS Q3 Sportback",
@@ -317,7 +317,7 @@
     },
     {
       "slug": "vw-golf-r-wallpaper",
-      "title": "Red Sky",
+      "title": "Volkswagen Golf R",
       "h1": "Black VW Golf R Wallpaper",
       "img": "vw-golf-r-wallpaper.jpg",
       "subject": "Volkswagen Golf R",
