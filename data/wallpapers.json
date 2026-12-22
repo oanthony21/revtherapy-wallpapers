@@ -6,7 +6,13 @@
     "home": "https://www.revtherapy.co",
     "umami": "1e17a963-95de-4431-a020-7de53ec30127",
     "title": "Free 4K Car Wallpapers",
-    "tagline": "Free 4K car wallpapers for iPhone & Android — new drops every week."
+    "tagline": "Free 4K car wallpapers for iPhone & Android — new drops every week.",
+    "cars_url": "https://cars.revtherapy.co/",
+    "lab_url": "https://lab.revtherapy.co/",
+    "games_url": "https://games.revtherapy.co/",
+    "videos_url": "https://www.instagram.com/rev.therapy",
+    "blog_url": "https://www.revtherapy.co/blog-index",
+    "gear_url": "https://www.revtherapy.co/gear"
   },
   "wallpapers": [
     {
@@ -41,7 +47,11 @@
         "bmw iphone wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A close-up of a green BMW M4 (G82) front, lit by red and blue light bars on a wet floor. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A close-up of a green BMW M4 (G82) front, lit by red and blue light bars on a wet floor. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/bmw/m4-g82/",
+        "name": "BMW M4"
+      }
     },
     {
       "slug": "jeep-wrangler-rubicon-wallpaper",
@@ -92,7 +102,11 @@
         "volkswagen iphone wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A black Volkswagen Golf GTI speeding through a rainy city at night between red neon and skyscrapers. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A black Volkswagen Golf GTI speeding through a rainy city at night between red neon and skyscrapers. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/volkswagen/golf-gti-mk7/",
+        "name": "Volkswagen Golf GTI"
+      }
     },
     {
       "slug": "ram-1500-wallpaper",
@@ -109,7 +123,11 @@
         "pickup truck wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A blacked-out RAM 1500 pickup on wet ground under a blood-red mountain sky. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A blacked-out RAM 1500 pickup on wet ground under a blood-red mountain sky. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/ram/1500/",
+        "name": "Ram 1500"
+      }
     },
     {
       "slug": "bmw-m3-g80-wallpaper",
@@ -126,7 +144,11 @@
         "bmw iphone wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A black BMW M3 (G80) on a rain-soaked city street glowing red at night. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A black BMW M3 (G80) on a rain-soaked city street glowing red at night. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/bmw/m3-g80/",
+        "name": "BMW M3"
+      }
     },
     {
       "slug": "nissan-370z-wallpaper",
@@ -143,7 +165,11 @@
         "jdm wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A grey Nissan 370Z on a wet race track at night under floodlights, beside red and white kerbs. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A grey Nissan 370Z on a wet race track at night under floodlights, beside red and white kerbs. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/nissan/370z/",
+        "name": "Nissan 370Z"
+      }
     },
     {
       "slug": "mercedes-amg-glc-63-wallpaper",
@@ -160,7 +186,11 @@
         "mercedes iphone wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A dark grey Mercedes-AMG GLC 63 on a city street at night, washed in red light. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A dark grey Mercedes-AMG GLC 63 on a city street at night, washed in red light. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/mercedes-benz/glc-x253/",
+        "name": "Mercedes-Benz GLC"
+      }
     },
     {
       "slug": "mercedes-amg-cls-63-wallpaper",
@@ -177,7 +207,11 @@
         "mercedes iphone wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A black Mercedes-AMG CLS 63 on wet asphalt under a concrete overpass at night. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A black Mercedes-AMG CLS 63 on wet asphalt under a concrete overpass at night. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/mercedes-benz/cls-63-amg-w218/",
+        "name": "Mercedes-Benz CLS 63 AMG"
+      }
     },
     {
       "slug": "mazda-cx-5-wallpaper",
@@ -194,7 +228,11 @@
         "race car wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A red and black Mazda CX-5 race build attacking a kerb on a floodlit track at dusk. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A red and black Mazda CX-5 race build attacking a kerb on a floodlit track at dusk. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/mazda/cx-5-kf/",
+        "name": "Mazda CX-5"
+      }
     },
     {
       "slug": "gmc-sierra-wallpaper",
@@ -211,7 +249,11 @@
         "pickup truck wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A black GMC Sierra AT4X on a muddy mountain trail under a dark storm sky. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A black GMC Sierra AT4X on a muddy mountain trail under a dark storm sky. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/gmc/sierra-1500/",
+        "name": "GMC Sierra 1500"
+      }
     },
     {
       "slug": "honda-cr-v-wallpaper",
@@ -228,7 +270,11 @@
         "honda iphone wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A dark grey Honda CR-V on a wet overlook above misty forest hills at blue hour. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A dark grey Honda CR-V on a wet overlook above misty forest hills at blue hour. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/honda/cr-v/",
+        "name": "Honda CR-V"
+      }
     },
     {
       "slug": "audi-rs3-wallpaper",
@@ -245,7 +291,11 @@
         "audi iphone wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A red Audi RS 3 Sportback on a mountain pass under a blood-red dusk sky. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A red Audi RS 3 Sportback on a mountain pass under a blood-red dusk sky. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/audi/rs3-8y/",
+        "name": "Audi RS 3"
+      }
     },
     {
       "slug": "audi-rs5-avant-wallpaper",
@@ -262,7 +312,11 @@
         "audi iphone wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A red Audi RS 5 Avant on a city rooftop at night, lit by a red glow. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A red Audi RS 5 Avant on a city rooftop at night, lit by a red glow. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/audi/rs5-b10/",
+        "name": "Audi RS 5"
+      }
     },
     {
       "slug": "audi-rs6-avant-wallpaper",
@@ -279,7 +333,11 @@
         "audi iphone wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A black Audi RS 6 Avant with a yellow stripe under a single studio spotlight and a red neon bar. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A black Audi RS 6 Avant with a yellow stripe under a single studio spotlight and a red neon bar. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/audi/rs6-avant-c8/",
+        "name": "Audi RS 6 Avant"
+      }
     },
     {
       "slug": "audi-rs7-wallpaper",
@@ -296,7 +354,11 @@
         "audi iphone wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A black Audi RS 7 Sportback in the rain, wrapped in red smoke and neon light. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A black Audi RS 7 Sportback in the rain, wrapped in red smoke and neon light. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/audi/rs7-sportback-c8/",
+        "name": "Audi RS 7 Sportback"
+      }
     },
     {
       "slug": "audi-rsq3-wallpaper",
@@ -313,7 +375,11 @@
         "audi iphone wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A bright green Audi RS Q3 Sportback on a wet, foggy forest road under a red street light. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A bright green Audi RS Q3 Sportback on a wet, foggy forest road under a red street light. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/audi/rs-q3-f3/",
+        "name": "Audi RS Q3"
+      }
     },
     {
       "slug": "vw-golf-r-wallpaper",
@@ -330,7 +396,11 @@
         "volkswagen iphone wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A black Volkswagen Golf R on a desert road under a deep red dusk sky. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A black Volkswagen Golf R on a desert road under a deep red dusk sky. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/volkswagen/golf-r-mk8/",
+        "name": "Volkswagen Golf R"
+      }
     },
     {
       "slug": "bmw-m3-e30-wallpaper",
@@ -415,7 +485,11 @@
         "supercar wallpaper iphone",
         "car wallpaper 4k"
       ],
-      "description": "A red Porsche 911 GT2 RS against a desaturated city building. Free 4K supercar phone wallpaper for iPhone and Android."
+      "description": "A red Porsche 911 GT2 RS against a desaturated city building. Free 4K supercar phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/porsche/911-gt2-rs/",
+        "name": "Porsche 911 GT2 RS"
+      }
     },
     {
       "slug": "toyota-supra-wallpaper",
@@ -432,7 +506,11 @@
         "black car wallpaper iphone",
         "car wallpaper 4k"
       ],
-      "description": "A black Toyota GR Supra at a sunset car meet. Free 4K JDM phone wallpaper for iPhone and Android."
+      "description": "A black Toyota GR Supra at a sunset car meet. Free 4K JDM phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/toyota/gr-supra-a90/",
+        "name": "Toyota GR Supra"
+      }
     },
     {
       "slug": "lamborghini-aventador-wallpaper",
@@ -449,7 +527,11 @@
         "lamborghini iphone wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A red Lamborghini Aventador SV with the sun behind it. Free 4K supercar phone wallpaper for iPhone and Android."
+      "description": "A red Lamborghini Aventador SV with the sun behind it. Free 4K supercar phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/lamborghini/aventador/",
+        "name": "Lamborghini Aventador"
+      }
     },
     {
       "slug": "dodge-challenger-wallpaper",
@@ -466,7 +548,11 @@
         "dark car wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A blacked-out Dodge Challenger with glowing red halo headlights at night. Free 4K muscle car phone wallpaper for iPhone and Android."
+      "description": "A blacked-out Dodge Challenger with glowing red halo headlights at night. Free 4K muscle car phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/dodge/challenger-srt-hellcat/",
+        "name": "Dodge Challenger SRT Hellcat"
+      }
     },
     {
       "slug": "bmw-m4-wallpaper",
@@ -500,7 +586,11 @@
         "porsche iphone wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A classic black Porsche 911 on a forest road in golden evening light. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A classic black Porsche 911 on a forest road in golden evening light. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/porsche/911-classic/",
+        "name": "Porsche 911 classic"
+      }
     },
     {
       "slug": "shelby-gt350-wallpaper",
@@ -517,7 +607,11 @@
         "muscle car wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A grey Shelby GT350 Mustang at sunset. Free 4K muscle car phone wallpaper for iPhone and Android."
+      "description": "A grey Shelby GT350 Mustang at sunset. Free 4K muscle car phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/ford/shelby-gt350-s550/",
+        "name": "Ford Shelby GT350"
+      }
     },
     {
       "slug": "mercedes-amg-wallpaper",
@@ -551,7 +645,11 @@
         "audi iphone wallpaper",
         "car wallpaper 4k"
       ],
-      "description": "A black Audi R8 under parking-garage lights. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A black Audi R8 under parking-garage lights. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/audi/r8-4s/",
+        "name": "Audi R8"
+      }
     },
     {
       "slug": "mustang-taillight-wallpaper",
@@ -585,7 +683,11 @@
         "supercar wallpaper iphone",
         "car wallpaper 4k"
       ],
-      "description": "A dark Ferrari 488 on wet city streets at dusk, tail lights glowing in the rain. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A dark Ferrari 488 on wet city streets at dusk, tail lights glowing in the rain. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/ferrari/488-gtb/",
+        "name": "Ferrari 488 GTB"
+      }
     },
     {
       "slug": "red-bmw-z4-wallpaper",
@@ -602,7 +704,11 @@
         "roadster wallpaper",
         "car wallpaper 4k iphone"
       ],
-      "description": "A red BMW Z4 roadster parked against a Norwegian waterfall and misty mountains. Free 4K phone wallpaper for iPhone and Android."
+      "description": "A red BMW Z4 roadster parked against a Norwegian waterfall and misty mountains. Free 4K phone wallpaper for iPhone and Android.",
+      "vault": {
+        "url": "https://cars.revtherapy.co/bmw/z4-g29/",
+        "name": "BMW Z4"
+      }
     },
     {
       "slug": "turbo-boost-wallpaper",

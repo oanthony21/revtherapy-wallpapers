@@ -44,7 +44,20 @@ nav .wrap{{display:flex;align-items:center;justify-content:space-between}}
 .logo{{font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:3px}}
 .logo .dot{{color:var(--red)}}
 .nav-links{{display:flex;gap:20px;font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--mut)}}
-.nav-links a:hover{{color:var(--red)}}
+.nav-links a:hover,.nav-links a.on{{color:var(--red)}}
+.burger{{display:none;background:none;border:0;color:var(--ink);font-size:26px;line-height:1;cursor:pointer;padding:4px 6px}}
+@media(max-width:820px){{
+.burger{{display:block}}
+.nav-links{{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#0d0d0d;border-bottom:1px solid var(--line);font-size:13px}}
+.nav-links.open{{display:flex}}
+.nav-links a{{padding:15px 20px;border-top:1px solid var(--line)}}
+}}
+.vlink{{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:center;margin-top:26px;padding:16px 18px;max-width:520px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--red);text-align:left;transition:border-color .2s}}
+.vlink:hover{{border-color:var(--red)}}
+.vlink small{{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--red)}}
+.vlink b{{grid-column:1;font-size:18px;line-height:1.3}}
+.vlink i{{grid-column:2;grid-row:1/3;font-style:normal;font-size:26px;color:var(--red)}}
+@media(max-width:820px){{.vlink{{margin-left:auto;margin-right:auto}}}}
 h1{{font-family:'Bebas Neue',sans-serif;font-weight:400;letter-spacing:.5px;line-height:.98}}
 .eyebrow{{font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--red)}}
 footer{{border-top:1px solid var(--line);background:#111;margin-top:70px;padding:34px 0;text-align:center;color:var(--mut);font-size:13px}}
@@ -90,10 +103,10 @@ footer a:hover{{color:var(--red)}}
 </head>
 <body>
 <nav><div class="wrap">
-  <a href="/" class="logo">REV<span class="dot">.</span>THERAPY</a>
+  <a href="{home}" class="logo">REV<span class="dot">.</span>THERAPY</a>
+  <button class="burger" type="button" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">&#9776;</button>
   <div class="nav-links">
-    <a href="/">All Wallpapers</a>
-    <a href="{home}">Main Site</a>
+    @@NAV@@
   </div>
 </div></nav>
 """
@@ -105,6 +118,19 @@ FOOT = """<footer><div class="wrap">
 <script defer src="https://cloud.umami.is/script.js" data-website-id="{umami}"></script>
 </body></html>
 """
+
+HEAD = HEAD.replace("@@NAV@@", "\n    ".join([
+    f'<a href="{S["cars_url"]}">Car Vault</a>', f'<a href="{S["lab_url"]}">Garage Lab</a>',
+    f'<a href="{S["games_url"]}">Games</a>', '<a class="on" href="/">Wallpapers</a>',
+    f'<a href="{S["videos_url"]}">Videos</a>', f'<a href="{S["blog_url"]}">Blog</a>', f'<a href="{S["gear_url"]}">Gear</a>']))
+
+def vault_link(w):
+    """Link to the car's Vault page. Only set `vault` when the wallpaper shows that exact generation."""
+    v = w.get("vault")
+    if not v:
+        return ""
+    return (f'<a class="vlink" href="{esc(v["url"])}" data-umami-event="vault-open"><small>In the Car Vault</small>'
+            f'<b>{esc(v["name"])}: full specs &amp; history</b><i>&rarr;</i></a>')
 
 def card(w):
     return (f'<a class="card" href="/{w["slug"]}/">'
@@ -181,6 +207,7 @@ def build_page(w):
     <a class="dl" href="/img/{w["img"]}" download="{dl_name}" data-umami-event="wallpaper-download" data-umami-event-slug="{w["slug"]}">Download Free &nbsp;↓</a>
     <span class="res">Free for personal use. iPhone &amp; Android. 4K.</span>
     <p class="desc">{esc(w["description"])}</p>
+    {vault_link(w)}
     <a class="back" href="/">← All wallpapers</a>
   </div>
 </div>
